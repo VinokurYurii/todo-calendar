@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# SQLite data (Docker volume also persists this; not versioned)
+backend/data/
+*.sqlite3
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.log

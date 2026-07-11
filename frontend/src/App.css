@@ -1,0 +1,102 @@
+.month-view {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.month-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.month-header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  min-width: 12ch;
+  text-align: center;
+}
+
+.month-header button {
+  font-size: 1.25rem;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+.calendar-grid {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.calendar-grid th {
+  padding: 4px;
+  font-weight: 500;
+  opacity: 0.7;
+}
+
+.day-cell {
+  vertical-align: top;
+  border: 1px solid var(--border, #444);
+  height: 110px;
+  padding: 4px;
+}
+
+.day-cell[data-current-month='false'] {
+  opacity: 0.4;
+}
+
+.day-cell[data-today='true'] {
+  background: rgba(170, 59, 255, 0.12);
+  border: 2px solid #aa3bff;
+}
+
+.day-cell-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.day-number {
+  font-weight: 600;
+}
+
+.day-tasks {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  font-size: 0.85rem;
+}
+
+.day-tasks li[data-status='done'] label {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.day-overflow {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.day-detail-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.day-detail-modal {
+  background: Canvas;
+  color: CanvasText;
+  padding: 16px;
+  border-radius: 8px;
+  min-width: 300px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
